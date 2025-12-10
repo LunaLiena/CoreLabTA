@@ -1,0 +1,199 @@
+*{
+    color: #bdc3c7;
+    box-sizing: border-box;
+}
+/* app/css/footer.css */
+.footer {
+  background-color: #000;
+  color: #bdc3c7;
+  padding: 40px 0 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer-container {
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Заголовок футера - отдельно сверху */
+.footer-header {
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Основные колонки футера */
+.footer-columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 60px;
+  margin-bottom: 40px;
+}
+
+.column {
+  flex: 1;
+  min-width: 300px;
+}
+
+/* Структурные компоненты */
+.stack {
+  display: flex;
+  flex-direction: column;
+}
+
+.row {
+  margin-bottom: 20px;
+}
+
+/* Стили для левой колонки */
+.company-title {
+  color: #3498db;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.company-details {
+  color: #bdc3c7;
+  line-height: 1.8;
+  font-size: 14px;
+  margin: 0;
+}
+
+.contact-block,
+.support-block {
+  margin-bottom: 25px;
+}
+
+.contact-block h4,
+.support-block h4 {
+  color: #3498db;
+  font-size: 16px;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.contact-item {
+  margin-bottom: 8px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.contact-label {
+  font-weight: 600;
+  min-width: 120px;
+  color: #bdc3c7;
+  font-size: 14px;
+}
+
+.contact-value {
+  color: #ecf0f1;
+  font-size: 14px;
+}
+
+/* Стили для правой колонки */
+.links-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.links-title {
+  color: #3498db;
+  font-size: 16px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* Стили для списков ссылок */
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-link {
+  color: #ecf0f1;
+  text-decoration: none;
+  font-size: 14px;
+  line-height: 1.5;
+  transition: color 0.3s ease;
+  display: block;
+}
+
+.footer-link:hover {
+  color: #3498db;
+  text-decoration: underline;
+}
+
+/* Нижняя часть футера */
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 20px;
+  text-align: center;
+  margin-top: 30px;
+}
+
+.copyright {
+  color: #95a5a6;
+  font-size: 14px;
+}
+
+/* Адаптивность */
+@media (max-width: 1024px) {
+  .footer-columns {
+    gap: 40px;
+  }
+  
+  .links-grid {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-columns {
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  .column {
+    width: 100% !important;
+  }
+  
+  .links-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  
+  .contact-item {
+    flex-direction: column;
+  }
+  
+  .contact-label {
+    min-width: auto;
+    margin-bottom: 2px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 30px 0 15px;
+  }
+  
+  .footer-container {
+    padding: 0 15px;
+  }
+  
+  .company-name {
+    font-size: 20px;
+  }
+  
+  .footer-header {
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+  }
+}
